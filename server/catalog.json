@@ -1,0 +1,588 @@
+[
+  {
+    "id": "chocolate-malt",
+    "name": "Chocolate Malt Cake",
+    "category": "classics",
+    "description": "Choose a one-pound or two-pound cake.",
+    "photo": "chocolate-malt.jpg",
+    "uploadedPhoto": null,
+    "stock": null,
+    "options": [
+      {
+        "label": "1 lb",
+        "price": 1300
+      },
+      {
+        "label": "2 lb",
+        "price": 2600
+      }
+    ],
+    "featured": false,
+    "seasonal": false,
+    "customQuote": false,
+    "sundae": false,
+    "fondant": false,
+    "active": true
+  },
+  {
+    "id": "chocolate-ganache",
+    "name": "Chocolate Ganache Cake",
+    "category": "classics",
+    "description": "Choose a one-pound or two-pound cake.",
+    "photo": "ganache-cake-cutout.png",
+    "uploadedPhoto": null,
+    "stock": null,
+    "options": [
+      {
+        "label": "1 lb",
+        "price": 1500
+      },
+      {
+        "label": "2 lb",
+        "price": 3000
+      }
+    ],
+    "featured": true,
+    "seasonal": false,
+    "customQuote": false,
+    "sundae": false,
+    "fondant": false,
+    "active": true
+  },
+  {
+    "id": "pineapple-cake",
+    "name": "Pineapple Cake",
+    "category": "classics",
+    "description": "Choose a one-pound or two-pound cake.",
+    "photo": "pineapple-cake-cutout.png",
+    "uploadedPhoto": null,
+    "stock": null,
+    "options": [
+      {
+        "label": "1 lb",
+        "price": 1200
+      },
+      {
+        "label": "2 lb",
+        "price": 2400
+      }
+    ],
+    "featured": true,
+    "seasonal": false,
+    "customQuote": false,
+    "sundae": false,
+    "fondant": false,
+    "active": true
+  },
+  {
+    "id": "mango-cake",
+    "name": "Mango Cake",
+    "category": "classics",
+    "description": "A classic mango cake available during mango season.",
+    "photo": "mango-cake.jpg",
+    "uploadedPhoto": null,
+    "stock": null,
+    "options": [
+      {
+        "label": "1 lb",
+        "price": 1150
+      },
+      {
+        "label": "2 lb",
+        "price": 2300
+      }
+    ],
+    "featured": false,
+    "seasonal": true,
+    "customQuote": false,
+    "sundae": false,
+    "fondant": false,
+    "active": true
+  },
+  {
+    "id": "pistachio-cake",
+    "name": "Pistachio Cake",
+    "category": "classics",
+    "description": "Choose a one-pound or two-pound cake.",
+    "photo": "pistachio-cake.jpg",
+    "uploadedPhoto": null,
+    "stock": null,
+    "options": [
+      {
+        "label": "1 lb",
+        "price": 1300
+      },
+      {
+        "label": "2 lb",
+        "price": 2600
+      }
+    ],
+    "featured": true,
+    "seasonal": false,
+    "customQuote": false,
+    "sundae": false,
+    "fondant": false,
+    "active": true
+  },
+  {
+    "id": "birthday-cake",
+    "name": "Birthday Cake",
+    "category": "custom",
+    "description": "Order the listed cake design and add a note with your cake message or other requests.",
+    "photo": "birthday-cake.jpg",
+    "uploadedPhoto": null,
+    "stock": null,
+    "options": [
+      {
+        "label": "Custom design",
+        "price": 2500
+      }
+    ],
+    "featured": true,
+    "seasonal": false,
+    "customQuote": false,
+    "sundae": false,
+    "fondant": false,
+    "active": true
+  },
+  {
+    "id": "anniversary-cake",
+    "name": "Anniversary Cake",
+    "category": "custom",
+    "description": "Order the listed cake design and add a note with your cake message or other requests.",
+    "photo": "anniversary-cake.jpg",
+    "uploadedPhoto": null,
+    "stock": null,
+    "options": [
+      {
+        "label": "Custom design",
+        "price": 2800
+      }
+    ],
+    "featured": false,
+    "seasonal": false,
+    "customQuote": false,
+    "sundae": false,
+    "fondant": false,
+    "active": true
+  },
+  {
+    "id": "graduation-cake",
+    "name": "Graduation Cake",
+    "category": "custom",
+    "description": "Order the listed cake design and add a note with your cake message or other requests.",
+    "photo": "graduation-cake.jpg",
+    "uploadedPhoto": null,
+    "stock": null,
+    "options": [
+      {
+        "label": "Custom design",
+        "price": 2700
+      }
+    ],
+    "featured": false,
+    "seasonal": false,
+    "customQuote": false,
+    "sundae": false,
+    "fondant": false,
+    "active": true
+  },
+  {
+    "id": "wedding-cake",
+    "name": "Wedding Cake",
+    "category": "custom",
+    "description": "Order the listed cake design and add a note with your cake message or other requests.",
+    "photo": "wedding-cake.jpg",
+    "uploadedPhoto": null,
+    "stock": null,
+    "options": [
+      {
+        "label": "Custom design",
+        "price": 6500
+      }
+    ],
+    "featured": false,
+    "seasonal": false,
+    "customQuote": false,
+    "sundae": false,
+    "fondant": false,
+    "active": true
+  },
+  {
+    "id": "classic-choc-chip",
+    "name": "Classic Chocolate Chip",
+    "category": "cookies",
+    "description": "Our classic chocolate chip flavour.",
+    "photo": "chunky-cookies.jpg",
+    "uploadedPhoto": null,
+    "stock": null,
+    "options": [
+      {
+        "label": "Single cookie",
+        "price": 250
+      }
+    ],
+    "featured": true,
+    "seasonal": false,
+    "customQuote": false,
+    "sundae": false,
+    "fondant": false,
+    "active": true
+  },
+  {
+    "id": "nutty-choc-chip",
+    "name": "Nutty Chocolate Chip",
+    "category": "cookies",
+    "description": "Chocolate chip cookies with nuts.",
+    "photo": "nutty-chocolate-chip.jpg",
+    "uploadedPhoto": null,
+    "stock": null,
+    "options": [
+      {
+        "label": "Single cookie",
+        "price": 300
+      }
+    ],
+    "featured": false,
+    "seasonal": false,
+    "customQuote": false,
+    "sundae": false,
+    "fondant": false,
+    "active": true
+  },
+  {
+    "id": "red-velvet-cookie",
+    "name": "Red Velvet Cream Cheese",
+    "category": "cookies",
+    "description": "Red velvet cookies with a cream cheese filling.",
+    "photo": "red-velvet-cookie.jpg",
+    "uploadedPhoto": null,
+    "stock": null,
+    "options": [
+      {
+        "label": "Single cookie",
+        "price": 300
+      }
+    ],
+    "featured": false,
+    "seasonal": false,
+    "customQuote": false,
+    "sundae": false,
+    "fondant": false,
+    "active": true
+  },
+  {
+    "id": "brownies",
+    "name": "Fudge Brownies",
+    "category": "brownies",
+    "description": "Choose a box size and add fondant lettering if you like.",
+    "photo": "classic-brownie.jpg",
+    "uploadedPhoto": null,
+    "stock": null,
+    "options": [
+      {
+        "label": "Pack of 3",
+        "price": 450
+      },
+      {
+        "label": "Pack of 9",
+        "price": 950
+      }
+    ],
+    "featured": true,
+    "seasonal": false,
+    "customQuote": false,
+    "sundae": false,
+    "fondant": true,
+    "active": true
+  },
+  {
+    "id": "vanilla-sundae",
+    "name": "Vanilla Sundae",
+    "category": "specials",
+    "description": "Order at least two sundaes. You can mix flavours.",
+    "photo": "vanilla-sundae.jpg",
+    "uploadedPhoto": null,
+    "stock": null,
+    "options": [
+      {
+        "label": "Single sundae",
+        "price": 250
+      }
+    ],
+    "featured": false,
+    "seasonal": false,
+    "customQuote": false,
+    "sundae": true,
+    "fondant": false,
+    "active": true
+  },
+  {
+    "id": "chocolate-sundae",
+    "name": "Chocolate Sundae",
+    "category": "specials",
+    "description": "Order at least two sundaes. You can mix flavours.",
+    "photo": "chocolate-sundae.jpg",
+    "uploadedPhoto": null,
+    "stock": null,
+    "options": [
+      {
+        "label": "Single sundae",
+        "price": 300
+      }
+    ],
+    "featured": false,
+    "seasonal": false,
+    "customQuote": false,
+    "sundae": true,
+    "fondant": false,
+    "active": true
+  },
+  {
+    "id": "custom-cupcakes",
+    "name": "Customized Cupcakes",
+    "category": "custom",
+    "description": "Pick a box size and tell us about your colours or theme.",
+    "photo": "cupcakes-box.jpg",
+    "uploadedPhoto": null,
+    "stock": null,
+    "options": [
+      {
+        "label": "Pack of 4",
+        "price": 650
+      },
+      {
+        "label": "Pack of 6",
+        "price": 950
+      }
+    ],
+    "featured": false,
+    "seasonal": false,
+    "customQuote": false,
+    "sundae": false,
+    "fondant": false,
+    "active": true
+  },
+  {
+    "id": "chocolate-cupcakes",
+    "name": "Classic Chocolate Cupcakes",
+    "category": "classics",
+    "description": "Classic chocolate cupcakes by the box.",
+    "photo": "chocolate-cupcakes-cutout.png",
+    "uploadedPhoto": null,
+    "stock": null,
+    "options": [
+      {
+        "label": "Pack of 4",
+        "price": 750
+      },
+      {
+        "label": "Pack of 6",
+        "price": 1100
+      }
+    ],
+    "featured": false,
+    "seasonal": false,
+    "customQuote": false,
+    "sundae": false,
+    "fondant": false,
+    "active": true
+  },
+  {
+    "id": "cupcake-bouquet",
+    "name": "Cupcake Bouquet",
+    "category": "custom",
+    "description": "Six cupcakes arranged as a bouquet. Add any colour preferences in the notes.",
+    "photo": "cupcake-bouquet.jpg",
+    "uploadedPhoto": null,
+    "stock": null,
+    "options": [
+      {
+        "label": "6-cupcake bouquet",
+        "price": 1950
+      }
+    ],
+    "featured": true,
+    "seasonal": false,
+    "customQuote": false,
+    "sundae": false,
+    "fondant": false,
+    "active": true
+  },
+  {
+    "id": "choco-heaven-tub",
+    "name": "Choco Heaven Tub",
+    "category": "specials",
+    "description": "A chocolate dessert served in an individual tub.",
+    "photo": "choco-heaven-tub.jpg",
+    "uploadedPhoto": null,
+    "stock": null,
+    "options": [
+      {
+        "label": "Single dessert tub",
+        "price": 650
+      }
+    ],
+    "featured": false,
+    "seasonal": false,
+    "customQuote": false,
+    "sundae": false,
+    "fondant": false,
+    "active": true
+  },
+  {
+    "id": "bento-gift-box",
+    "name": "Bento Gift Box",
+    "category": "gifts",
+    "description": "A personalized bento cake gift box.",
+    "photo": "bento-gift-box.jpg",
+    "uploadedPhoto": null,
+    "stock": null,
+    "options": [
+      {
+        "label": "Gift box",
+        "price": 1800
+      }
+    ],
+    "featured": false,
+    "seasonal": false,
+    "customQuote": false,
+    "sundae": false,
+    "fondant": false,
+    "active": true
+  },
+  {
+    "id": "banana-bread",
+    "name": "Banana Bread",
+    "category": "monthly",
+    "description": "This month’s banana bread with dark chocolate swirls, sold by the loaf.",
+    "photo": "banana-bread.jpg",
+    "uploadedPhoto": null,
+    "stock": null,
+    "options": [
+      {
+        "label": "Whole loaf",
+        "price": 1250
+      }
+    ],
+    "featured": true,
+    "seasonal": false,
+    "customQuote": false,
+    "sundae": false,
+    "fondant": false,
+    "active": true
+  },
+  {
+    "id": "dholki-cake",
+    "name": "Dholki Cake",
+    "category": "custom",
+    "description": "Order the listed dholki design and add your cake message in the notes.",
+    "photo": "dholki-cake.jpg",
+    "uploadedPhoto": null,
+    "stock": null,
+    "options": [
+      {
+        "label": "2 lb",
+        "price": 3800
+      }
+    ],
+    "featured": false,
+    "seasonal": false,
+    "customQuote": false,
+    "sundae": false,
+    "fondant": false,
+    "active": true
+  },
+  {
+    "id": "lily-cake",
+    "name": "Lily Cake",
+    "category": "custom",
+    "description": "Order the listed lily-inspired design and add your cake message in the notes.",
+    "photo": "lily-cake.jpg",
+    "uploadedPhoto": null,
+    "stock": null,
+    "options": [
+      {
+        "label": "2 lb",
+        "price": 4200
+      }
+    ],
+    "featured": true,
+    "seasonal": false,
+    "customQuote": false,
+    "sundae": false,
+    "fondant": false,
+    "active": true
+  },
+  {
+    "id": "nikkah-cake",
+    "name": "Nikkah Cake",
+    "category": "custom",
+    "description": "Order the listed nikkah design and add your cake message in the notes.",
+    "photo": "nikkah-cake.jpg",
+    "uploadedPhoto": null,
+    "stock": null,
+    "options": [
+      {
+        "label": "2 lb",
+        "price": 4800
+      }
+    ],
+    "featured": true,
+    "seasonal": false,
+    "customQuote": false,
+    "sundae": false,
+    "fondant": false,
+    "active": true
+  },
+  {
+    "id": "oreo-cake",
+    "name": "Oreo Cake",
+    "category": "classics",
+    "description": "A chocolate cookie cake in one-pound and two-pound sizes.",
+    "photo": "oreo-cake-cutout.png",
+    "uploadedPhoto": null,
+    "stock": null,
+    "options": [
+      {
+        "label": "1 lb",
+        "price": 1500
+      },
+      {
+        "label": "2 lb",
+        "price": 3000
+      }
+    ],
+    "featured": false,
+    "seasonal": false,
+    "customQuote": false,
+    "sundae": false,
+    "fondant": false,
+    "active": true
+  },
+  {
+    "id": "caramel-cupcakes",
+    "name": "Caramel Cupcakes",
+    "category": "classics",
+    "description": "Caramel cupcakes by the box.",
+    "photo": "caramel-cupcakes.jpg",
+    "uploadedPhoto": null,
+    "stock": null,
+    "options": [
+      {
+        "label": "Pack of 4",
+        "price": 800
+      },
+      {
+        "label": "Pack of 6",
+        "price": 1200
+      }
+    ],
+    "featured": false,
+    "seasonal": false,
+    "customQuote": false,
+    "sundae": false,
+    "fondant": false,
+    "active": true
+  }
+]
