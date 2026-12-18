@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/wttb_splash_sage" />
+    <item android:drawable="@drawable/wttb_splash_logo" android:width="220dp" android:height="202.4dp" android:gravity="center" />
+</layer-list>
+

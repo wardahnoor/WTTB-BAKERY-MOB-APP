@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="LaunchTheme" parent="@android:style/Theme.Light.NoTitleBar">
+        <item name="android:windowBackground">@color/wttb_splash_sage</item>
+        <item name="android:windowSplashScreenBackground">@color/wttb_splash_sage</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/wttb_splash_icon_v31</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">@color/wttb_splash_sage</item>
+    </style>
+</resources>
+
+

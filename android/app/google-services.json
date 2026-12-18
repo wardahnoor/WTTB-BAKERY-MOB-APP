@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "502847022600",
+    "project_id": "wttb-7fee7",
+    "storage_bucket": "wttb-7fee7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:502847022600:android:f8a28a3b138043355013bd",
+        "android_client_info": {
+          "package_name": "com.wardatriestobake.wttbapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "502847022600-c09b3r79d93t7aq9gk5t8uj5irsq16b3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.wardatriestobake.wttbapp",
+            "certificate_hash": "ee20d13d90abbe18688a3b62e9969d9f83539938"
+          }
+        },
+        {
+          "client_id": "502847022600-8munnq6kvjh416mr21bns137eo8eprg1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIPZ-75MJHrhBKQokYdUSJwpEVW9-zzJQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "502847022600-8munnq6kvjh416mr21bns137eo8eprg1.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
